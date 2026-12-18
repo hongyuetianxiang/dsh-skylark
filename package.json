@@ -1,0 +1,46 @@
+{
+  "name": "dsh-skylark",
+  "version": "0.1.0",
+  "description": "云雀 Skylark — DeepSeek Harness 的反射优先、结构化感知 Windows 桌面领航插件：UI Automation 语义快照 + 本地零 Token 快路径 + fail-closed 安全闸。",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "computer-use",
+    "skydive",
+    "uia",
+    "windows"
+  ],
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hongyuetianxiang/dsh-skylark.git"
+  },
+  "homepage": "https://github.com/hongyuetianxiang/dsh-skylark#readme",
+  "bugs": {
+    "url": "https://github.com/hongyuetianxiang/dsh-skylark/issues"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
